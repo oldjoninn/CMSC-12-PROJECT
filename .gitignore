@@ -179,3 +179,8 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Library Inventory System: the encrypted save file and its key stay local
+data/
+savefiles.dat
+filekey.key
